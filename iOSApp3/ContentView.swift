@@ -1,24 +1,18 @@
 //
 //  ContentView.swift
-//  iOSApp3
+//  AvatarEngine_Test
 //
-//  Created by Mac User on 2025-10-25.
+//  Created by Mac User on 2025-10-18.
 //
 
+// ContentView.swift
 import SwiftUI
 
 struct ContentView: View {
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
-        }
-        .padding()
+        AvatarTestView()
     }
 }
 
-#Preview {
-    ContentView()
-}
+
+
